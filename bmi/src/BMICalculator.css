@@ -1,0 +1,33 @@
+
+.bmi {
+  width: 300px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  background: lightblue;
+  border-radius: 10px;
+}
+
+.bmi h2 {
+  color: darkblue;
+}
+
+.bmi input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.bmi button {
+  padding: 10px 20px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.bmi button:hover {
+  background: darkblue;
+}
